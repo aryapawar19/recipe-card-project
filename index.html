@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recipe Cards</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🍽️ Delicious Recipe Cards</h1>
+    </header>
+
+    <section class="card-container">
+        <!-- Card 1 -->
+        <div class="card">
+            <img src="pizza.jpg" alt="Pizza">
+            <h2>Margherita Pizza</h2>
+            <p>Classic cheesy pizza with fresh basil.</p>
+            <button onclick="showRecipe('pizza')">View Recipe</button>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="card">
+            <img src="pasta.jpg" alt="Pasta">
+            <h2>Creamy Pasta</h2>
+            <p>Rich and creamy Alfredo-style pasta.</p>
+            <button onclick="showRecipe('pasta')">View Recipe</button>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="card">
+            <img src="burger.jpg" alt="Burger">
+            <h2>Veggie Burger</h2>
+            <p>Healthy and juicy plant-based burger.</p>
+            <p><em>Perfect for a quick lunch!</em></p>
+        
+            <button onclick="showRecipe('burger')">View Recipe</button>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="card">
+            <img src="salad.jpg" alt="Salad">
+            <h2>Fresh Salad</h2>
+            <p>Colorful salad with a variety of veggies.</p>
+            <button onclick="showRecipe('salad')">View Recipe</button>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="card">
+            <img src="chocolate cake.jpg" alt="Dessert">
+            <h2>Chocolate Cake</h2>
+            <p>Rich and moist chocolate cake with frosting.</p>
+            <button onclick="showRecipe('cake')">View Recipe</button>
+        </div>
+        <!-- Card 6 -->
+        <div class="card">
+            <img src="tomato soup.jpg" alt="Soup">
+            <h2>Tomato Soup</h2>
+            <p>Warm and comforting tomato soup with herbs.</p>
+            <button onclick="showRecipe('soup')">View Recipe</button>
+        </div>  
+        <!-- Card 7 -->
+        <div class="card">
+            <img src="garlic bread.jpg" alt="Bread">
+            <h2>Garlic Bread</h2>
+            <p>Crispy and buttery garlic bread with herbs.</p>
+            <button onclick="showRecipe('bread')">View Recipe</button>
+        </div>
+        <!-- Card 8 -->
+        <div class="card">
+            <img src="fruit smoothie.jpg" alt="Smoothie">
+            <h2>Fruit Smoothie</h2>
+            <p>Refreshing smoothie with mixed fruits.</p>
+            <button onclick="showRecipe('smoothie')">View Recipe</button>
+        </div>
+        <!-- Card 9 -->
+        <div class="card">
+            <img src="california roll.jpg" alt="Sushi">
+            <h2>California Roll</h2>
+            <p>Delicious sushi roll with crab and avocado.</p>
+            <button onclick="showRecipe('sushi')">View Recipe</button>      
+        </div>
+        <!-- Card 10 -->
+        <div class="card">
+            <img src="chicken tacos.jpg" alt="Tacos">
+            <h2>Chicken Tacos</h2>
+            <p>Spicy chicken tacos with fresh toppings.</p>
+            <button onclick="showRecipe('tacos')">View Recipe</button>
+        </div>
+    </section>
+
+    <!-- Popup Modal -->
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <h2 id="recipe-title"></h2>
+            <h3>Ingredients:</h3>
+            <ul id="recipe-ingredients"></ul>
+            <h3>Instructions:</h3>
+            <p id="recipe-instructions"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+<footer>
+    <p>© Arya Pawar - Recipe Cards. All rights reserved.</p>
+</footer>
+</html>
